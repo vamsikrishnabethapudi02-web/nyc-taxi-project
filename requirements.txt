@@ -1,11 +1,14 @@
-# Streamlit dashboard + training script
+# Streamlit dashboard + training script + ML slides
 streamlit>=1.37
 plotly>=5.24
 pandas>=2.0
 numpy
 scikit-learn>=1.4   # use the SAME version for training and for the app (see README)
+xgboost             # the final model is XGBoost: the app needs it to load model.joblib
 joblib
 pyarrow
 matplotlib
-shap                # optional: adds SHAP plots to the Explainability tab
+imbalanced-learn    # only for the SMOTE comparison in train_model.py
+python-pptx         # only for make_ml_slides.py
+Pillow
 jupyter

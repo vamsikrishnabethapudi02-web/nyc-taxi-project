@@ -1,0 +1,16 @@
+RESULTS  (test = 2,975,023 trips, train Jan 2015 - Feb 2016, test March 2016 (time split))
+High-fare = fare > $16.00  |  positives 19.0%  |  features known at pickup only
+
+Model                          F1  Recall  Precision  PR-AUC  ROC-AUC
+Always 'not high-fare'      0.000   0.000      0.000   0.203    0.500
+Pickup-area lookup          0.400   0.475      0.345   0.424    0.648
+Logistic regression         0.422   0.480      0.376   0.472    0.675
+Random forest               0.439   0.414      0.467   0.509    0.701
+XGBoost                     0.458   0.438      0.480   0.531    0.726
+
+XGBoost pickup + rate code   on all test trips             F1 0.487 | recall 0.444 | PR-AUC 0.571
+XGBoost pickup + rate code   on standard-rate trips only   F1 0.415 | recall 0.374 | PR-AUC 0.474
+XGBoost pickup only          on all test trips             F1 0.458 | recall 0.438 | PR-AUC 0.531
+XGBoost pickup only          on standard-rate trips only   F1 0.419 | recall 0.407 | PR-AUC 0.473
+
+Top features (SHAP share): pickup_lat_lon 56%, pickup_hour 18%, pickup_dow 7%, pickup_area 6%, is_2016 4%

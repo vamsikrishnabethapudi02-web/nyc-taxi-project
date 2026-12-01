@@ -1,0 +1,84 @@
+{
+  "created": "2026-12-01 09:50",
+  "sklearn_version": "1.6.1",
+  "xgboost_version": "3.4.1",
+  "input_file": "/content/drive/MyDrive/nyc-taxi/yellow_taxi_clean.parquet",
+  "rows_used": 11496446,
+  "train_rows": 7668650,
+  "val_rows": 852773,
+  "test_rows": 2975023,
+  "split": "train: Jan 2015, Jan-Feb 2016 \u00b7 test: Mar 2016",
+  "high_fare_cutoff": 16.0,
+  "high_fare_percentile": 0.8,
+  "features": [
+    "pickup_area",
+    "VendorID",
+    "pickup_hour",
+    "pickup_dow",
+    "is_weekend",
+    "year",
+    "passenger_count",
+    "pickup_latitude",
+    "pickup_longitude"
+  ],
+  "best_model": "XGBoost",
+  "thresholds": {
+    "Baseline: airport pickup = high-fare": 0.5,
+    "Logistic regression": 0.2078,
+    "Random forest": 0.2173,
+    "XGBoost": 0.2316,
+    "XGBoost + RatecodeID": 0.245
+  },
+  "validation_pr_auc": {
+    "Baseline: airport pickup = high-fare": 0.3497,
+    "Logistic regression": 0.4618,
+    "Random forest": 0.4986,
+    "XGBoost": 0.5211,
+    "XGBoost + RatecodeID": 0.5617
+  },
+  "area_centroids": {
+    "Bronx": [
+      40.82623291015625,
+      -73.91691207885742
+    ],
+    "Brooklyn": [
+      40.69367599487305,
+      -73.96875
+    ],
+    "JFK Airport": [
+      40.645111083984375,
+      -73.78260040283203
+    ],
+    "LaGuardia Airport": [
+      40.77364349365234,
+      -73.87085723876953
+    ],
+    "Manhattan: 14th to 59th St": [
+      40.75391387939453,
+      -73.9832305908203
+    ],
+    "Manhattan: above 59th St": [
+      40.779006958007805,
+      -73.96282196044923
+    ],
+    "Manhattan: below 14th St": [
+      40.725982666015625,
+      -73.99678802490233
+    ],
+    "Other (Staten Is., NJ, edges)": [
+      40.75553131103516,
+      -73.96892166137695
+    ],
+    "Queens": [
+      40.75215911865234,
+      -73.92256164550781
+    ]
+  },
+  "vendors": [
+    "1",
+    "2"
+  ],
+  "shap": true,
+  "has_ratecode": true,
+  "probabilities": "calibrated (isotonic regression fitted on the validation set)"
+}

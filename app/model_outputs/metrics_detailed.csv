@@ -1,0 +1,16 @@
+run_label,experiment,model,feature_set,subset,n_test,positive_share,threshold,accuracy,balanced_accuracy,precision,recall,f1,pr_auc,roc_auc,mcc,tp,fp,fn,tn,train_rows,train_sec,trees
+final,model_comparison,Always 'not high-fare',none,all test trips,2975023,0.2034,0.5,0.7966,0.5,0.0,0.0,0.0,0.2034,0.5,0.0,0,0,605055,2369968,0,0.0,
+final,model_comparison,Pickup-area lookup,pickup area only,all test trips,2975023,0.2034,0.199,0.7097,0.6225,0.345,0.4755,0.3999,0.4244,0.6485,0.2196,287686,546201,317369,1823767,7668650,0.0,
+final,model_comparison,Baseline: airport pickup = high-fare,airport pickup rule,all test trips,2975023,0.2034,0.5,0.8378,0.6056,0.9484,0.2142,0.3495,0.363,0.6056,0.4061,129606,7055,475449,2362913,0,0.0,
+final,model_comparison,Logistic regression,pickup only,all test trips,2975023,0.2034,0.2078,0.7321,0.6383,0.3758,0.4802,0.4216,0.472,0.6754,0.2539,290518,482454,314537,1887514,1500000,16.9,
+final,model_comparison,Random forest,pickup only,all test trips,2975023,0.2034,0.2173,0.7845,0.6467,0.4665,0.4145,0.439,0.5091,0.7012,0.307,250787,286777,354268,2083191,300000,318.3,
+final,model_comparison,XGBoost,pickup only,all test trips,2975023,0.2034,0.2316,0.7891,0.6584,0.4797,0.4382,0.458,0.5312,0.7259,0.328,265147,287540,339908,2082428,7668650,916.6,599.0
+final,subset,XGBoost,pickup only,standard-rate trips only,2906515,0.1847,0.2316,0.7916,0.6428,0.4318,0.407,0.419,0.4728,0.7115,0.2923,218441,287457,318330,2082287,7668650,0.0,
+final,ratecode_ablation,XGBoost,pickup + rate code,all test trips,2975023,0.2034,0.245,0.8096,0.6736,0.5386,0.4443,0.4869,0.5714,0.744,0.3739,268810,230256,336245,2139712,7668650,939.8,
+final,ratecode_ablation,XGBoost,pickup + rate code,standard-rate trips only,2906515,0.1847,0.245,0.8052,0.6383,0.4657,0.3736,0.4146,0.4738,0.7115,0.302,200530,230041,336241,2139703,7668650,0.0,
+final,ratecode_ablation,XGBoost,pickup only,all test trips,2975023,0.2034,0.2316,0.7891,0.6584,0.4797,0.4382,0.458,0.5312,0.7259,0.328,265147,287540,339908,2082428,7668650,0.0,
+final,ratecode_ablation,XGBoost,pickup only,standard-rate trips only,2906515,0.1847,0.2316,0.7916,0.6428,0.4318,0.407,0.419,0.4728,0.7115,0.2923,218441,287457,318330,2082287,7668650,0.0,
+final,imbalance_handling,No handling,pickup only,all test trips,2975023,0.2034,0.225,0.785,0.6511,0.4684,0.4254,0.4459,0.5216,0.7118,0.3134,257389,292109,347666,2077859,300000,31.2,
+final,imbalance_handling,Class weights,pickup only,all test trips,2975023,0.2034,0.5508,0.7838,0.6505,0.4656,0.4256,0.4447,0.5209,0.7099,0.3114,257520,295520,347535,2074448,300000,31.4,
+final,imbalance_handling,Random undersampling,pickup only,all test trips,2975023,0.2034,0.5743,0.7863,0.6488,0.4714,0.4169,0.4425,0.5176,0.7086,0.3118,252240,282835,352815,2087133,110578,26.5,
+final,imbalance_handling,SMOTE,pickup only,all test trips,2975023,0.2034,0.5374,0.7873,0.641,0.4725,0.3945,0.43,0.5046,0.6895,0.3024,238676,266439,366379,2103529,489422,37.4,
