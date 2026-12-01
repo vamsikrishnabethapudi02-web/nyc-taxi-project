@@ -1,7 +1,11 @@
-pandas
+# Streamlit dashboard + training script
+streamlit>=1.37
+plotly>=5.24
+pandas>=2.0
 numpy
-matplotlib
+scikit-learn>=1.4   # use the SAME version for training and for the app (see README)
+joblib
 pyarrow
+matplotlib
+shap                # optional: adds SHAP plots to the Explainability tab
 jupyter
-# Optional, for the GPU-accelerated path (needed for the "GPU-accelerated EDA" rubric item):
-# RAPIDS cuDF, install per https://docs.rapids.ai/install  (or use a GPU Colab/lab runtime that ships it)
