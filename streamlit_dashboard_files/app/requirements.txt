@@ -1,0 +1,10 @@
+# Streamlit dashboard only (Streamlit Community Cloud reads this file first because it sits next to
+# app/streamlit_app.py). scikit-learn and xgboost MUST match the versions model.joblib was trained with.
+streamlit>=1.45
+plotly>=5.24
+pandas>=2.0
+numpy
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib
+matplotlib
